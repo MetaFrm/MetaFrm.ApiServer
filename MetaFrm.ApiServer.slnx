@@ -1,0 +1,40 @@
+<Solution>
+  <Folder Name="/.github/" />
+  <Folder Name="/.github/workflows/">
+    <File Path=".github/workflows/build_10.0.yml" />
+  </Folder>
+  <Folder Name="/src/">
+    <File Path="src/Extensions.cs" />
+    <File Path="src/Program.cs" />
+  </Folder>
+  <Folder Name="/src/Auth/">
+    <File Path="src/Auth/Authorize.cs" />
+    <File Path="src/Auth/AuthorizeFilter.cs" />
+    <File Path="src/Auth/AuthorizeToken.cs" />
+  </Folder>
+  <Folder Name="/src/Controllers/" />
+  <Folder Name="/src/Controllers/V1/">
+    <File Path="src/Controllers/V1/AccessCodeController.cs" />
+    <File Path="src/Controllers/V1/AssemblyAttributeController.cs" />
+    <File Path="src/Controllers/V1/AssemblyController.cs" />
+    <File Path="src/Controllers/V1/LoginController.cs" />
+    <File Path="src/Controllers/V1/ProjectServiceController.cs" />
+    <File Path="src/Controllers/V1/ServiceController.cs" />
+    <File Path="src/Controllers/V1/TranslationDictionaryController.cs" />
+  </Folder>
+  <Folder Name="/src/Controllers/V2/">
+    <File Path="src/Controllers/V2/AccessCodeController.cs" />
+    <File Path="src/Controllers/V2/AssemblyAttributeController.cs" />
+    <File Path="src/Controllers/V2/AssemblyController.cs" />
+    <File Path="src/Controllers/V2/LoginController.cs" />
+    <File Path="src/Controllers/V2/ProjectServiceController.cs" />
+    <File Path="src/Controllers/V2/ServiceController.cs" />
+    <File Path="src/Controllers/V2/TranslationDictionaryController.cs" />
+  </Folder>
+  <Folder Name="/솔루션 항목/">
+    <File Path=".gitignore" />
+    <File Path="license" />
+    <File Path="README.md" />
+  </Folder>
+  <Project Path="net10/MetaFrm.ApiServer(net10.0).csproj" />
+</Solution>
