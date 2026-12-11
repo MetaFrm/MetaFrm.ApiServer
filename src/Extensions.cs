@@ -39,7 +39,7 @@ namespace MetaFrm.ApiServer
                        System.Text.Json.Serialization.JsonIgnoreCondition.WhenWritingNull;
             });
 
-            services.AddOpenApi();
+            services.AddSwaggerGen();
 
             services.AddFactory(new ConfigurationBuilder()
                                 .SetBasePath(Directory.GetCurrentDirectory())
@@ -55,13 +55,10 @@ namespace MetaFrm.ApiServer
         /// <returns></returns>
         public static WebApplication UseMetaFrm(this WebApplication builder)
         {
-            builder.MapOpenApi();
+            builder.UseSwagger();
 
-            //if (app.Environment.IsDevelopment())
-            //{
-            //    app.MapScalarApiReference();
-            //}
-            builder.MapScalarApiReference();
+            builder.MapScalarApiReference(options =>
+                options.WithOpenApiRoutePattern("/swagger/v1/swagger.json"));
 
             builder.UseHttpsRedirection();
 
